@@ -1,0 +1,8 @@
+.app {
+  min-height: 100vh;
+}
+
+.navbar {
+  background-color: #161b22;
+  border-bottom: 1px solid #30363d;
+}

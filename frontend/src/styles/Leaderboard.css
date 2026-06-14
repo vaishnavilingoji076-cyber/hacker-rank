@@ -1,0 +1,108 @@
+.leaderboard-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.leaderboard-container h1 {
+  text-align: center;
+  color: #58a6ff;
+  margin-bottom: 2rem;
+  font-size: 2rem;
+}
+
+.leaderboard-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #161b22;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid #30363d;
+}
+
+.leaderboard-table thead {
+  background-color: #0d1117;
+  border-bottom: 2px solid #30363d;
+}
+
+.leaderboard-table th {
+  padding: 1.5rem;
+  text-align: left;
+  color: #58a6ff;
+  font-weight: 600;
+}
+
+.leaderboard-table td {
+  padding: 1.5rem;
+  border-bottom: 1px solid #30363d;
+  color: #c9d1d9;
+}
+
+.leaderboard-row:hover {
+  background-color: #0d1117;
+}
+
+.rank {
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: #58a6ff;
+  width: 80px;
+}
+
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.score {
+  font-weight: bold;
+  color: #79c0ff;
+}
+
+.solved {
+  color: #7ee787;
+}
+
+.submissions {
+  color: #d29922;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-top: 2rem;
+  align-items: center;
+}
+
+.btn-prev,
+.btn-next {
+  padding: 0.75rem 1.5rem;
+  background-color: #238636;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s;
+  font-weight: 600;
+}
+
+.btn-prev:hover:not(:disabled),
+.btn-next:hover:not(:disabled) {
+  background-color: #2ea043;
+}
+
+.btn-prev:disabled,
+.btn-next:disabled {
+  background-color: #444c56;
+  cursor: not-allowed;
+  opacity: 0.5;
+}
